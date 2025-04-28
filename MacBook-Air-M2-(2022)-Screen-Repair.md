@@ -8,3 +8,10 @@ ScreenShoots of the MAC book
 
 OS first found model number for 13inch MACBOOK AIR M2
 ### MODEL: A2681
+
+Then Purchased the screen 
+
+
+Repaied it!
+
+
