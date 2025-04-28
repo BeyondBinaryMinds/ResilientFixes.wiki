@@ -12,6 +12,6 @@ OS first found model number for 13inch MACBOOK AIR M2
 Then Purchased the screen 
 
 
-Repaied it!
+Repaied it with IFIXIT KIT!
 
 
